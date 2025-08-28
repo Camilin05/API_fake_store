@@ -30,7 +30,7 @@ def consultar_todos_productos():
         
         # Mostrar solo los primeros 10 productos para no saturar la consola
         print(f"Total de productos: {len(datos)}")
-        print("Primeros 5 productos:")
+        print("Primeros 10 productos:")
         for i, producto in enumerate(datos[:10]):
             print(f"{i+1}. ID: {producto['id']} - {producto['title']} - ${producto['price']}")
             
